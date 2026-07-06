@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="shortcut icon" href="favicon.svg" type="image/svg">
+    <title>Compras da Semana</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="https://kit.fontawesome.com/aa799fd7cc.js" crossorigin="anonymous"></script>
+</head>
+
+<body>
+    <main class="container">
+        <div class="logo-container">
+            <h2 class="logo">= quicklist</h2>
+        </div>
+
+        <div class="content">
+            <div class="header">
+                <a href="#" class="back-link">← Voltar</a>
+                <h1 class="title">Compras da semana</h1>
+            </div>
+
+            <form class="form" id="itemForm">
+                <input type="text" name="novoItens" id="additems" placeholder="Adicione um novo item"
+                    class="input-item">
+                <button type="button" class="btn-add" id="btnAdd">Adicionar item</button>
+            </form>
+
+            <ul class="list" id="itemList">
+                <li class="list-item">
+                    <input type="checkbox" name="pao" id="pao">
+                    <label for="pao">Pão de forma</label>
+                    <i class="fa-regular fa-trash-can trash-icon"></i>
+                </li>
+                <li class="list-item">
+                    <input type="checkbox" name="cafe" id="cafe">
+                    <label for="cafe">Café preto</label>
+                    <i class="fa-regular fa-trash-can trash-icon"></i>
+                </li>
+                <li class="list-item">
+                    <input type="checkbox" name="suco" id="suco">
+                    <label for="suco">Suco de laranja</label>
+                    <i class="fa-regular fa-trash-can trash-icon"></i>
+                </li>
+                <li class="list-item">
+                    <input type="checkbox" name="bolacha" id="bolacha">
+                    <label for="bolacha">Bolacha</label>
+                    <i class="fa-regular fa-trash-can trash-icon"></i>
+                </li>
+            </ul>
+
+            <div class="alert" id="alert" style="display: none;">
+                <i class="fa-solid fa-circle-exclamation"></i>
+                <span class="alert-text">O item foi removido da lista</span>
+            </div>
+        </div>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
